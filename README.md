@@ -233,7 +233,7 @@ LOG MAPS V2.2
 
 Fav's Amusing Venues v1
 
-Relics' Pack v1.1
+Relics' Pack v1.1.1
 
 Robotnik Powerways v1.1
 
@@ -758,7 +758,7 @@ Burning Bone (less, 3 laps)
 
 Characters - Added the Rat King, Ganondorf, Rick the Hamster, Raspberyl, and Pamela Arwig. Removed Celeste.
 
-Maps - Added a map pack that is in beta (and blacklisted Exosphere Complex and Twisted Thicket from said pack due to apparent concerns about lag.) Updated Epic Cup Revival and THOKTRACKS. Lowered Hardhat Havoc to 4 laps. Removed all lap changes for Pro Pack. Blacklisted Labyrinth Zone, unblacklisted Eggman's Nightclub.
+Maps - Added a map pack that is in beta (and blacklisted Exosphere Complex and Twisted Thicket from said pack due to apparent concerns about lag.) Updated Epic Cup Revival, Relics' Pack, and THOKTRACKS. Lowered Hardhat Havoc to 4 laps. Removed all lap changes for Pro Pack. Blacklisted Labyrinth Zone, unblacklisted Eggman's Nightclub.
 
 Other - Horns and killbinds.
 
