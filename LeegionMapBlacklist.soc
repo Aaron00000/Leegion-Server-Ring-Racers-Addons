@@ -796,6 +796,15 @@ SkyBoxScaleY = 0
 SkyBoxScaleZ = 6
 Hidden = True
 
+Level RR_Labyrinth
+LevelName = Labyrinth
+TypeOfLevel = Race
+NumLaps = 2
+SkyTexture = SKYLB01
+Music = LABZ
+Mobjscale = FRACUNIT*26/100
+Hidden = True
+
 Level RR_DeathEgg
 LevelName = Death Egg
 TypeOfLevel = Race
@@ -2091,23 +2100,6 @@ Lua.Ruber = true
 Lua.deathchamber = true
 Hidden = True
 
-Level RUB_EggmansNightclub
-LevelName = Eggman's
-ZoneTitle = Nightclub
-TypeOfLevel = Race
-NumLaps = 2
-SkyTexture = SHSKY01
-Music = KMAP40,EGMNC1,EGMNC2
-SkyboxScale = 4*FRACUNIT
-MobjScale = 5*FRACUNIT/16
-LightAngle = 0
-LightContrast = 16
-Darkness = 0.75
-NoComms = True
-Lua.Ruber = true
-Lua.eggmansnightclub = true
-Hidden = True
-
 Level RUB_boomerangbattleship
 NoVisitNeeded = True
 LevelName = Boomerang
@@ -2546,7 +2538,6 @@ NumLaps = 2
 NoComms = True
 Hidden = True
 
-
 Level WRD_HardDeadDeck
 LevelName = Hard Dead
 ZoneTitle = Deck
@@ -2693,4 +2684,28 @@ LightContrast = 64
 LightAngle = 270
 EncoreLightContrast = 32
 EncoreLightAngle = 270
+Hidden = True
+
+Level NP_ExosphereComplex
+Levelname = Exosphere Complex
+Music = EXOCZ
+TypeOfLevel = Race
+NumLaps = 2
+SkyTexture = EXOSKYBT
+Mobjscale = 4*FRACUNIT/17
+NoVisitNeeded = True
+Hidden = True
+
+Level NP_TwistedThicket
+LevelName = Twisted Thicket
+TypeOfLevel = Race
+NumLaps = 2
+SkyTexture = DCGSKY
+Music = TWTHZ
+Weather = PRECIP_RAIN
+Mobjscale = FRACUNIT/4
+LightAngle = 90
+LightContrast = 16
+Lua.twisted = True
+NoVisitNeeded = True
 Hidden = True

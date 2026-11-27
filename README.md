@@ -33,7 +33,7 @@
 
 6, 2 - Maka Albarn,
 
-7, 2 - Alolan Raichu, Trigger-Chan,
+7, 2 - Alolan Raichu, Trigger-Chan, Pamela Arwig,
 
 8, 2 - Riders Sonic, Kiriko, Tiara Boobowski,
 
@@ -124,7 +124,7 @@
 
 4, 7 - Banjo-Kazooie, Neera, Hsien-Ko, Vanilla,
 
-5, 7 - Piccolo, Bubbloid, Patrick Star, Axel, Lythero, Snap the Sentinel, Scanty,
+5, 7 - Piccolo, Bubbloid, Patrick Star, Axel, Lythero, Snap the Sentinel, Scanty, Rick,
 
 6, 7 - Ramona, Akira, Aigis (Setdown),
 
@@ -149,7 +149,7 @@
 
 7, 8 - Johnny Bravo, Muscle Man,
 
-8, 8 - Wario, Lightning McQueen,
+8, 8 - Wario, Lightning McQueen, Ganondorf,
 
 9, 8 - Segata Sanshiro, Dark Matter, Neo Metal Sonic, Merga,
 
@@ -160,7 +160,7 @@
 
 3, 9 - Armstrong, Hatsune Miku,
 
-4, 9 - 
+4, 9 - Rat King,
 
 5, 9 - Knux Delux,
 
@@ -189,7 +189,7 @@ Gack Tracks v2.2
 
 Mado Dream Tracks 1.6
 
-Thok Tracks v1.5c
+Thok Tracks v1.5d
 
 Bushmill Cup v1.2a (edited)
 
@@ -237,9 +237,11 @@ Relics' Pack v1.1
 
 Robotnik Powerways v1.1
 
-Epic Cup Revival v1.6.3
+Epic Cup Revival v1.6.4
 
 Pro Pack X v2.1.2
+
+Super Nightmare Pack Z rc2
 
 
 ## BLACKLISTED VANILLA MAPS
@@ -366,6 +368,8 @@ Motobug Speedway
 Cloudtop Dimension
 
 Hot Crater
+
+Labyrinth Zone
 
 Death Egg
 
@@ -582,8 +586,6 @@ Retro Maze CEDX
 
 Midnight Bay
 
-Eggman's Nightclub
-
 Techno Base
 
 Lava Shelter
@@ -625,6 +627,10 @@ Hot Crater 2
 Ice Paradise 2
 
 Storm Coast
+
+Exosphere Complex
+
+Twisted Thicket
 
 
 ## Resized
@@ -695,6 +701,8 @@ Espresso Lane (less, 2 laps)
 
 Dimension Disaster (less, 4 laps)
 
+Hardhat Havoc (less, 4 laps)
+
 Bastion Isle (less, 2 laps)
 
 Vermillion Rig (less, 2 laps)
@@ -721,22 +729,6 @@ Lacustrine Disrepair (less, 3 laps)
 
 BSOD Ring (less, 5 laps)
 
-Festival Night (less, 3 laps)
-
-Blitz Beach (less, 3 laps)
-
-DK Mountain (less, 3 laps)
-
-Robotnik Raceway (less, 3 laps)
-
-Lonely Island (less, 3 laps)
-
-Twinkle Village (less, 3 laps)
-
-Great Galleon (less, 3 laps)
-
-Coconut Mall (less, 3 laps)
-
 Mean Bean Machinations (more, 3 laps)
 
 John Gutter (less, 2 laps)
@@ -760,6 +752,16 @@ Burning Bone (less, 3 laps)
 
 ============
 ## CHANGELOG
+
+11/27
+----
+
+Characters - Added the Rat King, Ganondorf, Rick the Hamster, and Pamela Arwig.
+
+Maps - Added a map pack that is in beta (and blacklisted Exosphere Complex and Twisted Thicket from said pack due to apparent concerns about lag.) Updated Epic Cup Revival and THOKTRACKS. Lowered Hardhat Havoc to 4 laps. Removed all lap changes for Pro Pack. Blacklisted Labyrinth Zone, unblacklisted Eggman's Nightclub.
+
+Other - Horns and killbinds.
+
 
 11/20
 ----
