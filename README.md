@@ -37,7 +37,7 @@
 
 8, 2 - Riders Sonic, Kiriko, Tiara Boobowski,
 
-9, 2 - Celeste, Cirno,
+9, 2 - Cirno,
 
 
 1, 3 - Milla, Robo-Hood, Dancing Banana,
@@ -50,7 +50,7 @@
 
 5, 3 - Aerith (Sonic OC Version), Adeleine, Reala, Chuck D. Head, Sage (Light),
 
-6, 3 - Jack-O', Kris, Kneesocks, Noel Vermillion, Bocchi, Peach,
+6, 3 - Jack-O', Kris, Kneesocks, Noel Vermillion, Bocchi, Peach, Raspberyl,
 
 7, 3 - Felicia, Lilac, Kumatora, Fox McCloud, Roaring Knight, Toe Jam, 
 
@@ -756,7 +756,7 @@ Burning Bone (less, 3 laps)
 11/27
 ----
 
-Characters - Added the Rat King, Ganondorf, Rick the Hamster, and Pamela Arwig.
+Characters - Added the Rat King, Ganondorf, Rick the Hamster, Raspberyl, and Pamela Arwig. Removed Celeste.
 
 Maps - Added a map pack that is in beta (and blacklisted Exosphere Complex and Twisted Thicket from said pack due to apparent concerns about lag.) Updated Epic Cup Revival and THOKTRACKS. Lowered Hardhat Havoc to 4 laps. Removed all lap changes for Pro Pack. Blacklisted Labyrinth Zone, unblacklisted Eggman's Nightclub.
 
