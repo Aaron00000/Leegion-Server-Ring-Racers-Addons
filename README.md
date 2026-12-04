@@ -766,7 +766,7 @@ Characters - Added Joe Musashi, Aggron, Neopolitan, an OC from todddoesstuff, Bo
 
 Maps - Added Mega Mayhem, updated Gack Tracks. Lowered House of Dreams to two laps. Blacklisted Relay Chamber for being a bit laggy.
 
-Other - 
+Other - Adjusted some horn's volume.
 
 
 11/27
