@@ -120,7 +120,7 @@
 
 2, 7 - Carl Wheezer, Kanji Tatsumi,
 
-3, 7 - Coach, Susie, Ness,
+3, 7 - Coach, Susie, Ness, Tabatha,
 
 4, 7 - Banjo-Kazooie, Neera, Hsien-Ko, Vanilla,
 
@@ -762,7 +762,7 @@ House of Dreams (less, 2 laps)
 12/4
 ----
 
-Characters - Added Joe Musashi, Aggron, Neopolitan, Boy with Ear Ring (Persona 1), and Eriko Kirishima. Removed Jake Freebird.
+Characters - Added Joe Musashi, Aggron, Neopolitan, an OC from todddoesstuff, Boy with Ear Ring (Persona 1), and Eriko Kirishima. Removed Jake Freebird.
 
 Maps - Added Mega Mayhem, updated Gack Tracks. Lowered House of Dreams to two laps. Blacklisted Relay Chamber for being a bit laggy.
 
