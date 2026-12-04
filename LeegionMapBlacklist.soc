@@ -2709,3 +2709,15 @@ LightContrast = 16
 Lua.twisted = True
 NoVisitNeeded = True
 Hidden = True
+
+Level NP_RelayChamber
+LevelName = Relay Chamber
+TypeOfLevel = Race
+NumLaps = 7
+SkyTexture = MTHSKY
+Music = RELCMZ
+Mobjscale = 4*FRACUNIT/21
+Weather = PRECIP_SPARKLES
+NoVisitNeeded = True
+CameraHeight = 125
+Hidden = True

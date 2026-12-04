@@ -18,7 +18,7 @@
 
 8, 1 - 
 
-9, 1 - Crazy Frog,
+9, 1 - Crazy Frog, Neopolitan,
 
 
 1, 2 - 
@@ -69,11 +69,11 @@
 
 5, 4 - Leon Powalski, Daisy, Yu Narukami, Rena, Flowery, Roll,
 
-6, 4 - Ugly Knuckles, Falco, Neptune, Lucina,
+6, 4 - Ugly Knuckles, Falco, Neptune, Lucina, Boy with Ear Ring,
 
 7, 4 - Buttguster, Wild Woody, Felicia (Fire Emblem),
 
-8, 4 - Spike, Saturn,
+8, 4 - Spike, Saturn, Joe Musashi,
 
 9, 4 - Hornet, Jino-Chan, Yuuko Aioi, Rei Ayanami,
 
@@ -86,13 +86,13 @@
 
 4, 5 - Dracula Flow, Squidward
 
-5, 5 - Jake Freebird,
+5, 5 - 
 
 6, 5 - Jack Black, Tifa, Diggle, Fubuki, NepGear, N64 Promo Mario, N64 Promo Luigi, Joker, Adigail,
 
 7, 5 - Wolf O'Donnell, Panty (Duochrome),
 
-8, 5 - Mario Tire, Youmu Konpaku,
+8, 5 - Mario Tire, Youmu Konpaku, Eriko Kirishima,
 
 9, 5 - Cell, Tillis, Infinite,
 
@@ -158,7 +158,7 @@
 
 2, 9 - Chunky Kong, Berret, Whispy Woods, Egg Shogun,
 
-3, 9 - Armstrong, Hatsune Miku,
+3, 9 - Armstrong, Hatsune Miku, Aggron,
 
 4, 9 - Rat King,
 
@@ -185,7 +185,7 @@
 
 ## Addon Packs
 --------------
-Gack Tracks v2.2
+Gack Tracks v2.3
 
 Mado Dream Tracks 1.6
 
@@ -242,6 +242,8 @@ Epic Cup Revival v1.6.4
 Pro Pack X v2.1.2
 
 Super Nightmare Pack Z rc2
+
+Mega Mayhem v0.1
 
 
 ## BLACKLISTED VANILLA MAPS
@@ -632,6 +634,8 @@ Exosphere Complex
 
 Twisted Thicket
 
+Relay Chamber.
+
 
 ## Resized
 ----------
@@ -749,9 +753,21 @@ Airspace Affray (less, 2 laps)
 
 Burning Bone (less, 3 laps)
 
+House of Dreams (less, 2 laps)
+
 
 ============
 ## CHANGELOG
+
+12/4
+----
+
+Characters - Added Joe Musashi, Aggron, Neopolitan, Boy with Ear Ring (Persona 1), and Eriko Kirishima. Removed Jake Freebird.
+
+Maps - Added Mega Mayhem, updated Gack Tracks. Lowered House of Dreams to two laps. Blacklisted Relay Chamber for being a bit laggy.
+
+Other - 
+
 
 11/27
 ----

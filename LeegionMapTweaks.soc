@@ -476,3 +476,16 @@ SkyboxScale = 16
 SkyTexture = ASAFSKY1
 LightContrast = 24
 NoVisitNeeded = True
+
+Level GACK_Mansus
+LevelName = House
+ZoneTitle = of Dreams
+TypeOfLevel = Race
+NoVisitNeeded = True
+NumLaps = 2
+SkyTexture = GKHDSKY2
+Music = GKMANS
+EncoreMusic = GKMANS
+PositionMusic = GKPOSI
+Followers = Bat,Hyudoro,Boo
+MobjScale = FRACUNIT/4
