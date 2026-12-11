@@ -16,7 +16,7 @@
 
 7, 1 - Warpstar Kirby, Ribbon, Charlotta, Pink,
 
-8, 1 - 
+8, 1 - Flicky (alt),
 
 9, 1 - Crazy Frog, Neopolitan,
 
@@ -27,7 +27,7 @@
 
 3, 2 - Gwenpool,
 
-4, 2 - Spamton, Naoto Shirogane, 
+4, 2 - Spamton, Naoto Shirogane, Lesha,
 
 5, 2 - Modern Amy, Slippy, Aria,
 
@@ -50,7 +50,7 @@
 
 5, 3 - Aerith (Sonic OC Version), Adeleine, Reala, Chuck D. Head, Sage (Light),
 
-6, 3 - Jack-O', Kris, Kneesocks, Noel Vermillion, Bocchi, Peach, Raspberyl,
+6, 3 - Jack-O', Kris, Kneesocks, Noel Vermillion, Bocchi, Peach, Raspberyl, Snoopy,
 
 7, 3 - Felicia, Lilac, Kumatora, Fox McCloud, Roaring Knight, Toe Jam, 
 
@@ -71,9 +71,9 @@
 
 6, 4 - Ugly Knuckles, Falco, Neptune, Lucina, Boy with Ear Ring,
 
-7, 4 - Buttguster, Wild Woody, Felicia (Fire Emblem),
+7, 4 - Buttguster, Wild Woody, Felicia (Fire Emblem), Belle,
 
-8, 4 - Spike, Saturn, Joe Musashi,
+8, 4 - Spike, Saturn, Joe Musashi, Anna,
 
 9, 4 - Hornet, Jino-Chan, Yuuko Aioi, Rei Ayanami,
 
@@ -99,7 +99,7 @@
 
 1, 6 - Kinger, Marx,
 
-2, 6 - Bandana Dee, Waddle Doo, Football Manager, Puggsy, Gino Fratelli,
+2, 6 - Bandana Dee, Waddle Doo, Football Manager, Puggsy, Gino Fratelli, Yoshi, 
 
 3, 6 - Link, Peppy, Stocking,
 
@@ -162,7 +162,7 @@
 
 4, 9 - Rat King,
 
-5, 9 - Knux Delux,
+5, 9 - Knux Delux, Donna Matrix,
 
 6, 9 - Coop,
 
@@ -746,7 +746,7 @@ House of Dreams (less, 2 laps)
 12/11
 ----
 
-Characters - 
+Characters - Added todd's Spinout pack.
 
 Maps - Added another beta map pack, updated Super Nightmare Pack, unblacklisted Relay Chamber to see how it performs after the Super Nightmare Pack's latest update. Removed Dreamy Treeway, GTKart2, Striker GP, Double Gear Pack, and Relics' Pack. Tweaked Touge a little and added minimaps to the Resonance zones.
 
