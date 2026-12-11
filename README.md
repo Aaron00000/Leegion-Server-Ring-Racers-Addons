@@ -187,8 +187,6 @@
 --------------
 Gack Tracks v2.3
 
-Mado Dream Tracks 1.6
-
 Thok Tracks v1.5d
 
 Bushmill Cup v1.2a (edited)
@@ -205,9 +203,7 @@ lizard pack v2.2 (edited)
 
 Yellow Crocodile Cup v2.6
 
-Noise's Toppin' Tumblers v1
-
-Spindashpak RE-PAK V1.6 dev
+Spindashpak RE-PAK V1.6
 
 Shark Pack v1.2.1
 
@@ -219,21 +215,11 @@ Neo Whale Maps v3 (Edited)
 
 Ruber Pack v10.4 Amazing Cup and Miracle Cup
 
-Super Striker GP v1.5.2 (edited)
-
-GTKart2 v3 (edited)
-
-Double Gear Pack v3.1 (edited)
-
-Dreamy Treeway v2.4
-
 Revenge of Fuckpak v2 (edited)
 
 LOG MAPS V2.2
 
 Fav's Amusing Venues v1
-
-Relics' Pack v1.1.1
 
 Robotnik Powerways v1.1
 
@@ -241,9 +227,11 @@ Epic Cup Revival v1.6.4
 
 Pro Pack X v2.1.2
 
-Super Nightmare Pack Z rc2
+Super Nightmare Pack Z rc3
 
 Mega Mayhem v0.1
+
+Prism Pak Disc II Pre-release
 
 
 ## BLACKLISTED VANILLA MAPS
@@ -630,12 +618,6 @@ Ice Paradise 2
 
 Storm Coast
 
-Exosphere Complex
-
-Twisted Thicket
-
-Relay Chamber.
-
 
 ## Resized
 ----------
@@ -685,6 +667,8 @@ Gambler's Hive (bigger)
 Pandora Palace (bigger)
 
 Burning Bone (bigger)
+
+Paradox Circuit (bigger)
 
 
 ## More/Less Laps
@@ -758,6 +742,16 @@ House of Dreams (less, 2 laps)
 
 ============
 ## CHANGELOG
+
+12/11
+----
+
+Characters - 
+
+Maps - Added another beta map pack, updated Super Nightmare Pack, unblacklisted Relay Chamber to see how it performs after the Super Nightmare Pack's latest update. Removed Dreamy Treeway, GTKart2, Striker GP, Double Gear Pack, and Relics' Pack. Tweaked Touge a little and added minimaps to the Resonance zones.
+
+Other - Added a horn.
+
 
 12/4
 ----
