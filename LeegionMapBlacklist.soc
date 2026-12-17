@@ -2685,3 +2685,30 @@ LightAngle = 270
 EncoreLightContrast = 32
 EncoreLightAngle = 270
 Hidden = True
+
+Level MC_MagdaleneGarden
+LevelName = Magdalene Gardens
+Nozone = True
+TypeOfLevel = Race
+SectionRace = True
+NumLaps = 1
+NoVisitNeeded = True
+SkyTexture = LOBASKY
+PositionMusic = PPDGT
+Music = PPMGG,PPMGE
+EncoreMusic = PPMGE
+MobjScale = FRACUNIT/4
+SkyboxScale = 4
+Hidden = True
+
+Level NP_RelayChamber
+LevelName = Relay Chamber
+TypeOfLevel = Race
+NumLaps = 7
+SkyTexture = MTHSKY
+Music = RELCMZ
+Mobjscale = 4*FRACUNIT/21
+Weather = PRECIP_SPARKLES
+NoVisitNeeded = True
+CameraHeight = 125
+Hidden = True

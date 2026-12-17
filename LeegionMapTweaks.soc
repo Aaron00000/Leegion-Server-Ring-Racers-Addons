@@ -489,12 +489,3 @@ EncoreMusic = GKMANS
 PositionMusic = GKPOSI
 Followers = Bat,Hyudoro,Boo
 MobjScale = FRACUNIT/4
-
-Level NP_ParadoxCircuit
-LevelName = Paradox Circuit
-TypeOfLevel = Race
-NumLaps = 4
-SkyTexture = SKY91
-Music = PACIRZ
-Mobjscale = FRACUNIT*10/46
-NoVisitNeeded = True

@@ -31,11 +31,11 @@
 
 5, 2 - Modern Amy, Slippy, Aria,
 
-6, 2 - Maka Albarn,
+6, 2 - Narmaya, Maka Albarn,
 
 7, 2 - Alolan Raichu, Trigger-Chan, Pamela Arwig,
 
-8, 2 - Riders Sonic, Kiriko, Tiara Boobowski,
+8, 2 - Riders Sonic, Kiriko, Tiara Boobowski, Harley Quinn,
 
 9, 2 - Cirno,
 
@@ -52,7 +52,7 @@
 
 6, 3 - Jack-O', Kris, Kneesocks, Noel Vermillion, Bocchi, Peach, Raspberyl, Snoopy,
 
-7, 3 - Felicia, Lilac, Kumatora, Fox McCloud, Roaring Knight, Toe Jam, 
+7, 3 - Felicia, Lilac, Kumatora, Fox McCloud, Roaring Knight, Toe Jam, Laharl,
 
 8, 3 - Spiderman,
 
@@ -618,6 +618,10 @@ Ice Paradise 2
 
 Storm Coast
 
+Relay Chamber
+
+Magdalene Garden
+
 
 ## Resized
 ----------
@@ -742,6 +746,16 @@ House of Dreams (less, 2 laps)
 
 ============
 ## CHANGELOG
+
+12/18
+----
+
+Characters - Added Narmaya, Harley Quinn, and Laharl.
+
+Maps - Fixed Paradox Circuit being too big. Blacklisted Magdeline Garden and Relay Chamber. Made Desert Bus marginally stupider.
+
+Other - Horns.
+
 
 12/11
 ----
