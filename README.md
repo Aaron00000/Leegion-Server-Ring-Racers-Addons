@@ -213,7 +213,7 @@ Dreturns Checkport v4 (Edited)
 
 Neo Whale Maps v3 (Edited)
 
-Ruber Pack v10.4 Amazing Cup and Miracle Cup
+Ruber Pack v10.4 Amazing Cup and Miracle Cup (and some beta stuff)
 
 Revenge of Fuckpak v2 (edited)
 
@@ -622,6 +622,8 @@ Relay Chamber
 
 Magdalene Garden
 
+Deserted Desire
+
 
 ## Resized
 ----------
@@ -752,7 +754,7 @@ House of Dreams (less, 2 laps)
 
 Characters - Added Narmaya, Harley Quinn, and Laharl.
 
-Maps - Fixed Paradox Circuit being too big. Blacklisted Magdeline Garden and Relay Chamber. Made Desert Bus marginally stupider.
+Maps - Fixed Paradox Circuit being too big. Blacklisted Magdeline Garden and Relay Chamber. Made Desert Bus marginally stupider. Trying some beta maps for ruber.
 
 Other - Horns.
 

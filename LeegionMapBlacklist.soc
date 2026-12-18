@@ -2149,6 +2149,22 @@ Lua.Ruber = true
 Lua.hologramhypogeum = true
 Hidden = True
 
+Level RUB_Columns
+NoVisitNeeded = True
+LevelName = Deserted
+ZoneTitle = Desire
+TypeOfLevel = Race
+NumLaps = 5
+SkyTexture = CLMN_A11
+Music = COLMN1,COLMN2,COLMN3
+SkyboxScale = 16*FRACUNIT
+MobjScale = 5*FRACUNIT/16
+LightAngle = 270
+LightContrast = 64
+Darkness = 0.75
+Lua.Ruber = true
+Hidden = True
+
 Level LOG_EggZeppelin
 LevelName = Sky Base
 Act = 1
